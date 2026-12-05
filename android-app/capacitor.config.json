@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.vocallooper",
+  "appName": "Vocal Looper",
+  "webDir": "www",
+  "backgroundColor": "#15121C",
+  "android": {
+    "allowMixedContent": false
+  }
+}
